@@ -4,21 +4,21 @@
             "id": 1,
             "plataforma": "linkedin", 
             "url": "https://www.linkedin.com/company/inovejr/", 
-            "icone": "linkedin.png",
+            "icone": "/linkedin.png",
             "texto": "Linkedin"
         },
         {
             "id": 2,
             "plataforma": "github", 
             "url": "https://github.com/inove-jr", 
-            "icone": "github.png",
+            "icone": "/github.png",
             "texto": "GitHub"
         },
         {
             "id": 3,
             "plataforma": "whatsapp", 
             "url": "https://wa.me/558791702552", 
-            "icone": "whatsapp.png",
+            "icone": "/whatsapp.png",
             "texto": "Entre em contato"
         },
         {
