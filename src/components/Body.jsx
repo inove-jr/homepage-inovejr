@@ -5,8 +5,14 @@ import data from "../data.json"
 export default function Body(){
     return(
         <div>   
+<<<<<<< Updated upstream
             <div className="absolute bg-[#092435] w-full h-screen flex items-center justify-center overflow-hidden sm:w-full sm:h-screen"> 
                 <img src={ FundoNavBar } alt="" className="h-screen w-full object-contain opacity-90 mix-blend-lighten pointer-events-none select-none
+=======
+            <div className="absolute bg-[#092435] w-full h-screen flex items-center justify-center overflow-hidden 
+                            sm:absolute sm:bg-[#092435] sm:w-full sm:h-screen sm:flex sm:items-center sm:justify-center sm:overflow-hidden"> 
+                <img src={ FundoNavBar } alt="" className="w-full aspect-square object-contain opacity-90 mix-blend-lighten pointer-events-none select-none
+>>>>>>> Stashed changes
                             sm:h-[80vh] sm:w-auto sm:object-contain sm:absolute sm:opacity-90 sm:mix-blend-lighten sm:pointer-events-none sm:select-none"/>
                 
                 <div className="absolute flex flex-col justify-center items-center text-center text-white gap-10 sm:flex sm:flex-row sm:justify-center sm:items-center sm:gap-100 ">
