@@ -1,6 +1,14 @@
 import { Link } from "react-router-dom";
-import logoUrl from '../assets/logo.png'
-
+import { Menu } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
+import logoUrl from "../assets/logo.png";
 
 export default function NavBar() {
   return (
@@ -12,44 +20,24 @@ export default function NavBar() {
 
         <ul className="flex gap-4 text-[0.6rem] sm:text-[0.9rem] sm:flex sm:gap-10">
             <li>
-                <Link to="/QuemSomos" className="
-                  hover:border-b-3 
-                  border-solid 
-                  border-[#FA6A1B] 
-                  py-3 
-
-                  sm:hover:border-b-3 
-                  sm:border-solid 
-                  sm:border-[#FA6A1B]
-                  sm:py-3">
-                    QUEM SOMOS
-                </Link>
+                <Button variant="ghost" asChild className="
+                 rounded-none bg-transparent! text-white border-0 border-b-2 border-transparent hover:bg-transparent! hover:text-white hover:border-[#FA6A1B] py-3 ">
+                  
+                    <Link to="/QuemSomos">QUEM SOMOS</Link>
+                    
+                  </ Button>
             </li>
             <li>
-                <Link to="/Servicos" className="
-                hover:border-b-3 
-                border-solid 
-                border-[#FA6A1B]
-                py-3 
-
-                sm:hover:border-b-3 
-                sm:border-solid 
-                sm:border-[#FA6A1B]
-                sm:py-3">
-                  SERVIÇOS
-                </Link>
+                <Button variant="ghost" asChild  
+                className="rounded-none bg-transparent! text-white border-0 border-b-2 border-transparent hover:bg-transparent! hover:text-white hover:border-[#FA6A1B] py-3 ">
+                  <Link to="/Servicos"> SERVIÇOS </Link>
+                </  Button>
             </li>
             <li>
-                <Link to="/Contato" className="
-                hover:border-b-3 
-                border-solid 
-                border-[#FA6A1B]
-                py-3 
-                
-                sm:hover:border-b-3 
-                sm:border-solid 
-                sm:border-[#FA6A1B] 
-                sm:py-3">CONTATO</Link>
+                <Button variant="ghost" asChild className="rounded-none bg-transparent! text-white border-0 border-b-2 border-transparent hover:bg-transparent! hover:text-white hover:border-[#FA6A1B] py-3">
+                  
+                  <Link to="/Contato" >CONTATO</Link>
+                </Button>
             </li>
         </ul>
       </nav>
