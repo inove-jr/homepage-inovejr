@@ -7,11 +7,13 @@ import Servicos from './routes/Servicos.jsx'
 import QuemSomos from './routes/QuemSomos.jsx'
 import Contato from './routes/Contato.jsx'
 import Home from './routes/Home.jsx'
+import Erro from './routes/ErroPage.jsx'
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <App />,
+    errorElement: <Erro />,
     children: [
       {
         index: true,

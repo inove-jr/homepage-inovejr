@@ -12,7 +12,7 @@ export default function NavBar() {
 
         <ul className="flex gap-4 text-[0.6rem] sm:text-[0.9rem] sm:flex sm:gap-10">
             <li>
-                <Link to="/" className="
+                <Link to="/QuemSomos" className="
                   hover:border-b-3 
                   border-solid 
                   border-[#FA6A1B] 
@@ -26,7 +26,7 @@ export default function NavBar() {
                 </Link>
             </li>
             <li>
-                <Link to="/" className="
+                <Link to="/Servicos" className="
                 hover:border-b-3 
                 border-solid 
                 border-[#FA6A1B]
@@ -40,7 +40,7 @@ export default function NavBar() {
                 </Link>
             </li>
             <li>
-                <Link to="/" className="
+                <Link to="/Contato" className="
                 hover:border-b-3 
                 border-solid 
                 border-[#FA6A1B]
